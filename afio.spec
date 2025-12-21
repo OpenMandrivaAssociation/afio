@@ -9,6 +9,7 @@ Url:		https://members.chello.nl/~k.holtman/afio.html
 Source0:	https://fossies.org/linux/misc/afio-%{version}.tar.xz
 License:	LGPL
 
+BuildRequires:	make
 %description
 Afio makes cpio-format archives. It deals somewhat gracefully with input
 data corruption, supports multi-volume archives during interactive
