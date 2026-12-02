@@ -2,10 +2,10 @@
 
 Name:           afio
 Version:        2.5.2
-Release:        1
+Release:        2
 Summary:        Archiver program which writes cpio format archives
 Group:		Archiving/Backup
-Url:		https://members.chello.nl/~k.holtman/afio.html
+Url:		https://github.com/kholtman/afio
 Source0:	https://fossies.org/linux/misc/afio-%{version}.tar.xz
 License:	LGPL
 
